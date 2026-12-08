@@ -1,0 +1,90 @@
+:root{--haldi:#FFDB61;--mirchi:#D60F28;--kesar:#FF912E;--dhaniya:#1F4D14;--tawa:#1d1410;--malai:#FFF8E1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',system-ui,sans-serif;background:var(--malai);color:var(--tawa);line-height:1.6}
+h1,h2,h3{font-family:'Lilita One',Impact,sans-serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);color:var(--mirchi)}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);color:var(--dhaniya);margin-bottom:1rem}
+h3{font-size:1.3rem;margin-bottom:.4rem}
+a{color:var(--mirchi)}
+.wrap{max-width:1060px;margin:auto;padding:0 20px}
+header{background:var(--haldi);position:sticky;top:0;z-index:5;border-bottom:4px solid var(--mirchi)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:84px;gap:10px;flex-wrap:wrap}
+.logo img{height:74px;display:block}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--tawa);font-weight:800;padding:8px 14px;border-radius:30px}
+nav a:hover{background:var(--malai)}
+nav a[aria-current]{background:var(--mirchi);color:#fff}
+.menu-btn{display:none;background:var(--mirchi);color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:800}
+.hero{background:var(--haldi);padding:48px 0 60px}
+.split{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+.hero p{font-size:1.15rem;margin:14px 0 24px;max-width:34em}
+.thali{width:100%;max-width:380px;margin:auto;display:block}
+.btn{display:inline-block;background:var(--mirchi);color:#fff;text-decoration:none;font:inherit;font-weight:800;border:2px solid var(--mirchi);border-radius:40px;padding:11px 24px;cursor:pointer;margin:0 8px 8px 0}
+.btn.alt{background:transparent;color:var(--dhaniya);border-color:var(--dhaniya)}
+.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
+section{padding:52px 0}
+.band{background:var(--dhaniya);color:#fff}.band h2{color:var(--haldi)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;color:var(--tawa);border-radius:18px;padding:24px;border-top:7px solid var(--kesar);box-shadow:0 6px 20px #0000000d}
+.price{font-family:'Lilita One',sans-serif;color:var(--mirchi);font-size:1.5rem;margin:10px 0}
+.tabs{margin-bottom:24px}
+.tabs button{background:#fff;color:var(--tawa);border-color:var(--kesar)}
+.tabs button[aria-selected=true]{background:var(--mirchi);border-color:var(--mirchi);color:#fff}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;list-style:none}
+.items li{background:#fff;border-radius:12px;padding:15px 18px;border-left:6px solid var(--kesar);font-weight:800}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.cal-head button{width:40px;height:40px;border-radius:50%;border:0;background:var(--haldi);font-size:1.2rem;cursor:pointer}
+.cal-head button:disabled{opacity:.3;cursor:default}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
+.cal b{font-size:.75rem;color:#6b5b52}
+.cal button{aspect-ratio:1;border:2px solid transparent;border-radius:10px;font:inherit;font-weight:800;cursor:pointer;background:#e3f2d9;color:var(--dhaniya)}
+.cal button.limited{background:#ffe3c4;color:#8a4300}
+.cal button.booked{background:#f9d0d5;color:#8d0a1b;text-decoration:line-through;cursor:not-allowed}
+.cal button.past{background:transparent;color:#bbb;cursor:default;text-decoration:none}
+.cal button.picked{background:var(--mirchi);color:#fff;border-color:var(--tawa)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:.85rem}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px}
+label{display:block;font-weight:800;margin:12px 0 4px}
+input,select,textarea{width:100%;font:inherit;padding:11px;border:2px solid #ead9a5;border-radius:10px;background:#fff}
+form .btn{margin-top:16px}
+#result,.result{background:#fff3c4;border-radius:12px;padding:16px;margin-top:12px;white-space:pre-wrap}
+.result[hidden]{display:none}
+footer{background:var(--tawa);color:#f5e9d8;padding:30px 0;text-align:center}
+footer a{color:var(--haldi)}
+:focus-visible{outline:3px solid var(--dhaniya);outline-offset:2px}
+@media(max-width:760px){
+ .split,.book{grid-template-columns:1fr}
+ .menu-btn{display:block}
+ nav{display:none;width:100%;flex-direction:column;padding-bottom:12px}
+ nav.open{display:flex}
+ .logo img{height:62px}
+}
+html{scroll-padding-top:94px}
+.hero strong{display:block;margin-bottom:12px;color:var(--dhaniya)}
+.meals{margin:20px 0 40px}
+.meals a,#monthly .card a{font-weight:800}
+.meals .price,#monthly .price{font-size:2rem}
+.split p+p,#about p+p,#contact p,dt{margin-top:12px}
+.split p+.btn,#monthly .card a{display:inline-block;margin-top:20px}
+dt{font-weight:800;color:var(--dhaniya)}
+#bookings{background:#ffedbd}
+.intro{margin-bottom:24px}
+#about p{max-width:70ch}
+.book>*,.split>*{min-width:0;overflow-wrap:anywhere}
+.result{overflow-wrap:anywhere}
+.band :focus-visible{outline-color:var(--haldi)}
+.band .card :focus-visible{outline-color:var(--dhaniya)}
+@media(max-width:900px){
+ .menu-btn{display:block}
+ nav{display:none;width:100%;flex-direction:column;padding-bottom:12px;max-height:65vh;overflow:auto}
+ nav.open{display:flex}
+}
+@media(max-width:520px){
+ section,.hero{padding:32px 0}
+ .thali{max-width:230px}
+ .card{padding:18px}
+ .cal button{min-width:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
